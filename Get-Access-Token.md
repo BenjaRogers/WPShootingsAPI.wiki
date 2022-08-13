@@ -5,4 +5,4 @@ GET
 https://wpshootingsapi.herokuapp.com/login
 
 ## Headers
-Authorization: Basic <username> <password>
+Authorization: Basic username password
