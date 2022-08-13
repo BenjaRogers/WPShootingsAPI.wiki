@@ -1,4 +1,4 @@
-To get an access token you need a profile to use for basic authentication. So you need a username and password. That's it. Passwords get hashed in the database, but don't use your bank password, ya know?
+To get an access token you need a profile to use for basic authentication. So you need a username and password. That's it. Passwords get hashed in the database, its just basic auth so don't use your bank password.
 
 ## Request
 POST <br>
