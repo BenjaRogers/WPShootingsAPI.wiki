@@ -1,5 +1,6 @@
 # Schema
-\* querying /person by id has "user" instead of people. 
+\* querying /person by id has "user" instead of people.
+ 
     "people" : [
        {
         "age" : Float
