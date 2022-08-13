@@ -34,5 +34,5 @@ Using /person/params?\<query parameters> requests can be filtered with the follo
 * state : string
 * threat_level : string
 
-For example, to get all fatal police shootings in Los Angeles, CA you would use <br>
+You can mix and match these parameters however you like. For example, to get all fatal police shootings in Los Angeles, CA you would use <br>
 https://wpshootingsapi.herokuapp.com/person/params?state=CA&city=Los%20Angeles
